@@ -1,4 +1,4 @@
-# Hi, I'm Alamin Mohammed
+# Hi, I'm Al-Amin Mohammed
 
 ### QA & Automation Engineer | Systems Thinker | Lifelong Learner
 
@@ -14,7 +14,7 @@ I'm currently seeking QA/Automation roles where I can leverage my technical foun
 
 | Test Automation | DevOps & Tools | Languages & Data | Currently Exploring |
 | :--- | :--- | :--- | :--- |
-| Playwright, @axe-core | GitHub Actions, Jenkins, Docker | TypeScript, Python, SQL | Machine Learning Fundamentals |
+| Playwright, @axe-core | GitHub Actions, Jenkins, Docker | JavaScript, Python, SQL | Machine Learning Fundamentals |
 | API Testing (Postman, TDD) | CI/CD Pipeline Integration | JSON Schema Validation | AI-Powered Testing Tools |
 | Accessibility Testing | Git, Bug Tracking Systems | RESTful APIs | Nigerian License Plate Recognition |
 | E2E Framework Design | Workflow Orchestration | Database Fundamentals | Risk-Driven Test Strategies |
@@ -26,7 +26,7 @@ I'm currently seeking QA/Automation roles where I can leverage my technical foun
 ### ✅ QA & Test Automation
 *Focused on building maintainable, risk-aware automation frameworks.*
 
-- **[OrangeHRM Playwright Automation](https://github.com/alamin-omoyele/orangehrm-playwright-automation)** – End-to-end test suite for HRIS platform using Playwright + TypeScript. Implements page object model, accessibility checks via @axe-core, and CI integration. Demonstrates structured approach to testing complex enterprise workflows.
+- **[OrangeHRM Playwright Automation](https://github.com/alamin-omoyele/orangehrm-playwright-automation)** – End-to-end test suite for HRIS platform using Playwright + JavaScript. Implements page object model, accessibility checks via @axe-core, and CI integration. Demonstrates structured approach to testing complex enterprise workflows.
 - **[Alafata Telegram Inventory Bot](https://github.com/alafata-automations/telegram-inventory-bot)** – Automated inventory management bot with integrated testing. Validates message flows, error handling, and data persistence across edge cases.
 
 ### 📊 Data & ML Exploration
