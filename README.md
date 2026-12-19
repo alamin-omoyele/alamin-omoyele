@@ -57,7 +57,7 @@ I'm currently seeking QA/Automation roles where I can leverage my technical foun
 - **Open to:** QA/Automation Engineer roles, contract testing projects, mentorship conversations
 - **Location:** Lagos, Nigeria (Remote-friendly)
 - **Email:** [alamin.omoyele@gmail.com]
-- **LinkedIn:** [linkedin.com/in/alamin-mohammed]
+- **LinkedIn:** [linkedin.com/in/al-amin-mohammed]
 
 ---
 
