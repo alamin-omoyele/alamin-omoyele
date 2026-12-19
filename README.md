@@ -1,64 +1,50 @@
 # Hi, I'm Al-Amin Mohammed
 
-### QA & Automation Engineer | Systems Thinker | Lifelong Learner
+### Aspiring QA & Test Automation Engineer | Aerospace Engineering graduate
 
-I'm a Software QA & Automation Engineer with a B.Sc. in Aerospace Engineering and prior experience in industrial maintenance. My background trained me to think in terms of **risk, failure modes, and system reliability**—skills I now apply to building robust test automation frameworks and ensuring software quality.
+I test software the way aerospace engineers are trained to think: in terms of **risk, failure modes and reliability**. I build my own apps too, so I know where software tends to break, and I'm turning that into a structured QA practice: automated end-to-end tests, API checks, accessibility testing and CI.
 
-I'm currently seeking QA/Automation roles where I can leverage my technical foundation and passion for breaking (then fixing) complex systems. When I'm not automating tests, I'm exploring ML/AI and data pipelines to better understand the intelligent systems of tomorrow.
+I'm looking for an **internship or junior QA / test automation role** where I can learn on a real team and contribute from day one.
 
-> **My Approach:** I believe great QA isn't just about finding bugs—it's about understanding user intent, business risk, and system architecture. I test both the happy path and the sad path because real users don't follow scripts.
+> **How I approach testing:** Finding bugs is the easy part. The real work is understanding user intent, business risk and system architecture. I test the happy path and the sad path, because real users don't follow scripts.
 
 ---
 
-## Core Competencies
+## Skills
 
-| Test Automation | DevOps & Tools | Languages & Data | Currently Exploring |
-| :--- | :--- | :--- | :--- |
-| Playwright, @axe-core | GitHub Actions, Jenkins, Docker | JavaScript, Python, SQL | Machine Learning Fundamentals |
-| API Testing (Postman, TDD) | CI/CD Pipeline Integration | JSON Schema Validation | AI-Powered Testing Tools |
-| Accessibility Testing | Git, Bug Tracking Systems | RESTful APIs | Nigerian License Plate Recognition |
-| E2E Framework Design | Workflow Orchestration | Database Fundamentals | Risk-Driven Test Strategies |
+| Test Automation | API & Data | CI/CD & Tools | Languages |
+| --- | --- | --- | --- |
+| Playwright | Postman | GitHub Actions | JavaScript |
+| Page Object Model | RESTful APIs | Docker, Jenkins | Python |
+| Accessibility testing (@axe-core) | JSON schema validation | Git, bug tracking | SQL |
 
 ---
 
 ## Featured Projects
 
-### ✅ QA & Test Automation
-*Focused on building maintainable, risk-aware automation frameworks.*
+### QA & Test Automation
 
-- **[OrangeHRM Playwright Automation](https://github.com/alamin-omoyele/orangehrm-playwright-automation)** – End-to-end test suite for HRIS platform using Playwright + JavaScript. Implements page object model, accessibility checks via @axe-core, and CI integration. Demonstrates structured approach to testing complex enterprise workflows.
-- **[Alafata Telegram Inventory Bot](https://github.com/alafata-automations/telegram-inventory-bot)** – Automated inventory management bot with integrated testing. Validates message flows, error handling, and data persistence across edge cases.
+- **[OrangeHRM Playwright Automation](https://github.com/alamin-omoyele/orangehrm-playwright-automation)**: End-to-end test suite for an HR management platform. Uses Playwright with JavaScript, the page object model, accessibility checks via @axe-core, and CI integration.
+- **[Alafata Telegram Inventory Bot](https://github.com/alafata-automations/telegram-inventory-bot)**: Inventory management bot with tests covering message flows, error handling and data persistence edge cases.
 
-### 📊 Data & ML Exploration
-*Building foundational understanding of data systems and AI/ML concepts.*
+### Data Pipelines (testing data-heavy systems)
 
-- **[Nigerian License Plate Detection & Recognition](#)** *(In Progress)* – Computer vision project applying OCR and object detection to Nigerian license plates. Learning ML fundamentals through hands-on implementation.
-- **[Stock Analytics Data Pipeline](https://github.com/alamin-omoyele/stock-analytics-data-pipeline)** – ETL pipeline for financial data. Explores data validation, transformation logic, and pipeline testing—directly applicable to testing data-intensive applications.
-- **[Retail Sales Data Pipeline](https://github.com/alamin-omoyele/retail-sales-data-pipeline)** – Batch processing pipeline demonstrating understanding of data flow, schema validation, and error recovery patterns.
+- **[Stock Analytics Data Pipeline](https://github.com/alamin-omoyele/stock-analytics-data-pipeline)**: ETL pipeline for financial data, with data validation and transformation checks.
+- **[Retail Sales Data Pipeline](https://github.com/alamin-omoyele/retail-sales-data-pipeline)**: Batch processing pipeline with schema validation and error recovery.
 
-### 🧪 Full-Stack & Systems Projects
-*Understanding application architecture to become a better tester.*
+### Apps I've Built
 
-- **[HifzFlow App](https://github.com/alamin-omoyele/hifzflow-app)** / **[Aura Flow](https://github.com/alamin-omoyele/aura-flow)** / **[RunOps App](https://github.com/alamin-omoyele/runops-app)** – Full-stack applications built to understand component interactions, state management, and deployment workflows. These projects inform my test design by giving me developer-level empathy.
+Building full applications gives me a developer's view of how components, state and deployments interact, which shapes how I design tests.
 
----
-
-## What I'm Working On Now
-
-- Deepening **Playwright** expertise with advanced patterns (parallel execution, visual regression, network mocking)
-- Building foundational **ML/AI** knowledge through project-based learning (no tutorials-only approach)
-- Practicing **risk-driven testing** strategies for time-constrained environments
-- Strengthening **CI/CD** integration skills with GitHub Actions and Docker
+- **[HifzFlow](https://github.com/alamin-omoyele/hifzflow-app)**: Quran memorization app using spaced repetition.
+- **[RunOps](https://github.com/alamin-omoyele/runops-app)**: Operations app for small business operators.
+- **[Aura Flow](https://github.com/alamin-omoyele/aura-flow)**
 
 ---
 
 ## Let's Connect
 
-- **Open to:** QA/Automation Engineer roles, contract testing projects, mentorship conversations
-- **Location:** Lagos, Nigeria (Remote-friendly)
-- **Email:** [alamin.omoyele@gmail.com]
-- **LinkedIn:** [linkedin.com/in/al-amin-mohammed]
-
----
-
-*"Quality is never an accident; it is always the result of high intention, sincere effort, intelligent direction, and skillful execution."* – William A. Foster
+- **Open to:** Internships, junior QA / automation roles, contract testing projects
+- **Location:** Lagos, Nigeria (remote-friendly)
+- **Email:** [alamin.omoyele@gmail.com](mailto:alamin.omoyele@gmail.com)
+- **LinkedIn:** [linkedin.com/in/al-amin-mohammed](https://linkedin.com/in/al-amin-mohammed)
